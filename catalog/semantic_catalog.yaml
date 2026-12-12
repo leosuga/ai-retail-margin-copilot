@@ -1,0 +1,48 @@
+version: "1.0"
+semantic_layer: retail_gold_certified
+owner: analytics-engineering
+
+certified_views:
+  vw_semantic_sales_margin:
+    grain: "month + region + channel + category + abc_class"
+    description: "Financially recognized omnichannel sales, SCD2 historical COGS, and gross margin."
+    metrics:
+      - net_invoiced_revenue_brl
+      - historical_cogs_brl
+      - historical_gross_margin_brl
+      - naive_scd1_margin_brl
+      - units_sold
+
+  vw_semantic_regional_pnl:
+    grain: "region + channel"
+    description: "Commercial vs. Financial P&L reconciliation across regions and channels."
+    metrics:
+      - gross_captured_revenue_brl
+      - canceled_returned_gross_brl
+      - recognized_discount_brl
+      - tax_brl
+      - net_invoiced_revenue_brl
+      - historical_gross_margin_brl
+
+  vw_semantic_inventory_risk:
+    grain: "latest snapshot_date + store_id + product_id"
+    description: "Store x SKU inventory control tower: Curve A stockout risk, Curve C overstock, and phantom inventory."
+    metrics:
+      - system_stock_qty
+      - days_of_supply
+      - stock_value_at_cost_brl
+      - estimated_7d_lost_revenue_brl
+      - stockout_flag
+      - overstock_flag
+      - phantom_inventory_flag
+
+  vw_semantic_supplier_otif:
+    grain: "supplier_id + category"
+    description: "Sell-in supplier performance: total received BRL, order cuts, OTIF %, fill rate %, and delay."
+    metrics:
+      - deliveries
+      - received_amount_brl
+      - shortage_amount_brl
+      - otif_pct
+      - fill_rate_pct
+      - avg_delay_days

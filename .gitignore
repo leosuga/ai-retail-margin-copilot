@@ -1,0 +1,19 @@
+# Environment & Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Generated Local Semantic DB & HTML Demo
+data/semantic/*.db
+demo/*.html
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

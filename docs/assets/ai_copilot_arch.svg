@@ -1,0 +1,102 @@
+<svg viewBox="0 0 980 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI Retail Margin Copilot Architecture">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <filter id="sh" x="-2%" y="-3%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="980" height="370" rx="12" fill="#ffffff"/>
+  <rect x="10" y="10" width="960" height="350" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <text x="26" y="36" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#0f172a">
+    AI Retail Root-Cause &amp; Margin Copilot — Certified Semantic Grounding &amp; Evals
+  </text>
+  <text x="26" y="53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" fill="#475569">
+    Executive Prompt → Deterministic Semantic Tools + Read-Only SQL Whitelist → Pydantic Structured Output → Numeric Guardrail
+  </text>
+
+  <!-- Step 1: Executive Question -->
+  <rect x="24" y="84" width="174" height="122" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5" filter="url(#sh)"/>
+  <rect x="24" y="84" width="174" height="26" rx="8" fill="#334155"/>
+  <text x="34" y="101" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">1. EXECUTIVE PROMPT</text>
+  <text x="34" y="128" font-family="sans-serif" font-size="8.7" font-style="italic" fill="#0f172a">"Why did gross margin</text>
+  <text x="34" y="142" font-family="sans-serif" font-size="8.7" font-style="italic" fill="#0f172a">drop between May–Jul</text>
+  <text x="34" y="156" font-family="sans-serif" font-size="8.7" font-style="italic" fill="#0f172a">and Aug–Oct 2026?"</text>
+  <text x="34" y="182" font-family="sans-serif" font-size="8.2" fill="#475569">+ Adversarial SQL checks</text>
+  <text x="34" y="195" font-family="sans-serif" font-size="8.2" fill="#475569">(DROP / raw table blocked)</text>
+
+  <!-- Step 2: Semantic Tools + Guarded SQL -->
+  <rect x="226" y="72" width="256" height="270" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6" filter="url(#sh)"/>
+  <rect x="226" y="72" width="256" height="26" rx="8" fill="#047857"/>
+  <text x="236" y="89" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">2. GOVERNED SEMANTIC TOOLS</text>
+
+  <rect x="236" y="108" width="236" height="24" rx="4" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="244" y="124" font-family="monospace" font-size="8.6" fill="#0f172a">get_margin_bridge_pvm()</text>
+  <rect x="236" y="138" width="236" height="24" rx="4" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="244" y="154" font-family="monospace" font-size="8.6" fill="#0f172a">get_top_margin_detractors()</text>
+  <rect x="236" y="168" width="236" height="24" rx="4" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="244" y="184" font-family="monospace" font-size="8.6" fill="#0f172a">get_stockout_and_phantom_impact()</text>
+  <rect x="236" y="198" width="236" height="24" rx="4" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="244" y="214" font-family="monospace" font-size="8.6" fill="#0f172a">get_supplier_otif_root_causes()</text>
+
+  <rect x="236" y="230" width="236" height="44" rx="5" fill="#fefce8" stroke="#eab308"/>
+  <text x="244" y="247" font-family="monospace" font-size="8.5" font-weight="700" fill="#854d0e">run_readonly_semantic_sql()</text>
+  <text x="244" y="262" font-family="sans-serif" font-size="8.1" fill="#713f12">Blocks DDL/DML; whitelist vw_semantic_*</text>
+
+  <rect x="236" y="282" width="236" height="48" rx="5" fill="#ffffff" stroke="#34d399"/>
+  <text x="244" y="299" font-family="sans-serif" font-size="8.6" font-weight="700" fill="#065f46">Certified Gold Views (P0.1)</text>
+  <text x="244" y="314" font-family="monospace" font-size="8" fill="#334155">vw_semantic_sales_margin | _inventory_risk</text>
+  <text x="244" y="325" font-family="monospace" font-size="8" fill="#334155">vw_semantic_supplier_otif | _regional_pnl</text>
+
+  <!-- Step 3: Copilot Orchestrator & LLM -->
+  <rect x="510" y="84" width="206" height="142" rx="8" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.6" filter="url(#sh)"/>
+  <rect x="510" y="84" width="206" height="26" rx="8" fill="#7e22ce"/>
+  <text x="520" y="101" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">3. ORCHESTRATOR &amp; LLM</text>
+  <text x="520" y="128" font-family="sans-serif" font-size="9" font-weight="700" fill="#581c87">RetailMarginCopilot</text>
+  <text x="520" y="145" font-family="sans-serif" font-size="8.4" fill="#334155">• Grounded / OpenRouter / Ollama</text>
+  <text x="520" y="160" font-family="sans-serif" font-size="8.4" fill="#334155">• Pydantic v2 Structured Output</text>
+  <text x="520" y="175" font-family="sans-serif" font-size="8.4" fill="#334155">• Semantic Catalog Injection</text>
+  <text x="520" y="190" font-family="sans-serif" font-size="8.4" fill="#334155">• Latency &amp; USD Cost Telemetry</text>
+  <text x="520" y="212" font-family="monospace" font-size="8.2" fill="#6b21a8">CopilotDiagnosisOutput</text>
+
+  <!-- Step 4: Numeric Guardrail & Evals -->
+  <rect x="744" y="84" width="212" height="244" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" filter="url(#sh)"/>
+  <rect x="744" y="84" width="212" height="26" rx="8" fill="#b45309"/>
+  <text x="754" y="101" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">4. GUARDRAIL &amp; AI EVALS</text>
+
+  <rect x="754" y="120" width="192" height="84" rx="6" fill="#ffffff" stroke="#fcd34d"/>
+  <text x="762" y="137" font-family="sans-serif" font-size="9" font-weight="700" fill="#92400e">Numeric Faithfulness Gate</text>
+  <text x="762" y="153" font-family="sans-serif" font-size="8.2" fill="#334155">Verifies every BRL / % figure in</text>
+  <text x="762" y="166" font-family="sans-serif" font-size="8.2" fill="#334155">executive_summary matches</text>
+  <text x="762" y="179" font-family="sans-serif" font-size="8.2" fill="#334155">the SQL tool payload (0% halluc.)</text>
+  <text x="762" y="196" font-family="sans-serif" font-size="8.2" font-weight="700" fill="#15803d">numeric_fidelity_verified = True</text>
+
+  <rect x="754" y="214" width="192" height="102" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="762" y="232" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e40af">15-Case Golden Eval Suite</text>
+  <text x="762" y="248" font-family="sans-serif" font-size="8.2" fill="#334155">• 13 Executive Retail Questions</text>
+  <text x="762" y="262" font-family="sans-serif" font-size="8.2" fill="#334155">• 2 Adversarial SQLi Prompts</text>
+  <text x="762" y="278" font-family="sans-serif" font-size="8.2" font-weight="700" fill="#1d4ed8">100% Routing &amp; Faithfulness</text>
+  <text x="762" y="294" font-family="sans-serif" font-size="8.2" fill="#334155">+ Audited Evidence &amp; SQL</text>
+
+  <!-- Bottom note under step 1 & 3 -->
+  <rect x="24" y="226" width="174" height="102" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="34" y="246" font-family="sans-serif" font-size="9" font-weight="700" fill="#0f172a">Interactive Interfaces</text>
+  <text x="34" y="264" font-family="sans-serif" font-size="8.3" fill="#334155">• Standalone HTML Showcase</text>
+  <text x="34" y="279" font-family="sans-serif" font-size="8.3" fill="#334155">  (5 pre-computed scenarios)</text>
+  <text x="34" y="296" font-family="sans-serif" font-size="8.3" fill="#334155">• Streamlit Live App</text>
+  <text x="34" y="311" font-family="sans-serif" font-size="8.3" fill="#334155">• CLI (`ask`, `eval`, `run-all`)</text>
+
+  <rect x="510" y="242" width="206" height="86" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="520" y="261" font-family="sans-serif" font-size="9" font-weight="700" fill="#166534">Zero-Hallucination Output</text>
+  <text x="520" y="278" font-family="sans-serif" font-size="8.2" fill="#334155">• Executive Summary</text>
+  <text x="520" y="292" font-family="sans-serif" font-size="8.2" fill="#334155">• Root Causes &amp; Action Plan</text>
+  <text x="520" y="306" font-family="sans-serif" font-size="8.2" fill="#334155">• Exact SQL Queries + Cost USD</text>
+
+  <!-- Arrows -->
+  <line x1="198" y1="145" x2="223" y2="145" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="482" y1="155" x2="507" y2="155" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="716" y1="155" x2="741" y2="155" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+</svg>
