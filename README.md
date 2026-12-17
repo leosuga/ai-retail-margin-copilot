@@ -5,6 +5,8 @@
 [![Golden AI Evals: 15/15](https://img.shields.io/badge/AI_Evals-15%2F15_PASS_(100%25_Numeric_Fidelity)-7e22ce)](evals/run_evals.py)
 
 > **Português (BR):** [Leia a versão em Português (`README.pt-br.md`)](README.pt-br.md)
+>
+> **Live Interactive Demo (1-Click, No Setup):** [Open AI Retail Margin Copilot & 15 Golden Evals ↗](https://lsanalytics.ia.br/demos/ai-retail-margin-copilot/) · [Full Case Study](https://lsanalytics.ia.br/cases/04-ai-analyst-retail)
 
 An executive **AI Retail Analytics Copilot** grounded strictly in a **Certified Semantic Layer (`vw_semantic_*`)** built on top of [**`retail-modern-data-platform` (P0.1)**](https://github.com/leosuga/retail-modern-data-platform).
 

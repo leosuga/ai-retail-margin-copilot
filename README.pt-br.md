@@ -1,6 +1,8 @@
 # AI Retail Root-Cause & Margin Copilot (PT-BR)
 
 > **English Version:** [Read the English README (`README.md`)](README.md)
+>
+> **Demo Interativa Ao Vivo (1 clique):** [Abrir Copiloto de IA & 15 Golden Evals ↗](https://lsanalytics.ia.br/demos/ai-retail-margin-copilot/) · [Case completo](https://lsanalytics.ia.br/cases/04-ai-analyst-retail)
 
 Copiloto analítico de **Diagnóstico de Causa-Raiz e Margem no Varejo**, ancorado em uma **Camada Semântica Certificada (`vw_semantic_*`)** sobre os dados Gold do [**`retail-modern-data-platform` (P0.1)**](https://github.com/leosuga/retail-modern-data-platform).
 
